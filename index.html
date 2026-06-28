@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>Sort & Reverse Strings</title></head>
+<body>
+
+<h1>Sort and Reverse Strings</h1>
+
+<h2>Reverse a String</h2>
+<p id="o1"></p>
+
+<h2>Sort Characters</h2>
+<p id="o2"></p>
+
+<h2>Sort Array of Strings</h2>
+<p id="o3"></p>
+
+<h2>Reverse Array of Strings</h2>
+<p id="o4"></p>
+
+<script>
+let str = "hello";
+let rev = str.split("").reverse().join("");
+document.getElementById("o1").innerText = str + " -> " + rev;
+
+let sorted = str.split("").sort().join("");
+document.getElementById("o2").innerText = str + " -> " + sorted;
+
+let names = ["Rahul", "Ankit", "Priya", "Deepak"];
+document.getElementById("o3").innerText = names.sort().join(", ");
+
+document.getElementById("o4").innerText = names.reverse().join(", ");
+</script>
+
+</body>
+</html>
